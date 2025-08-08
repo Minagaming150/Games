@@ -1,0 +1,61 @@
+body{
+    background-image: url("car.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+}
+
+.head{
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+}
+
+.links{
+    margin-top: 50px;
+}
+
+.logo {
+    margin-top: 25px;
+    font-size: 25px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+a {
+    margin: 15px;
+    color: white;
+    text-decoration:none ;
+    font-size: 20px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+a:hover{
+    color: rgb(155, 145, 145);
+}
+
+a:active{
+    color: #1d7c99;
+}
+
+.links button{
+    height: 70px;
+    width: 190px;
+    border-radius: 15px;
+    background-color: #00c2ff;
+    border-style: solid;
+    border-color: #00c2ff;   
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: medium;
+}
+
+.links button:hover{
+    background-color: #1d7c99;
+    border-color: #1d7c99;   
+}
+
+
+.links button:active{
+    background-color: #173943;
+    border-color: #173943;   
+}
